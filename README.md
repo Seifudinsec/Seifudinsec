@@ -1,13 +1,47 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFCCF2,100:0033FF&height=180&section=header&text=Seifudin%20Hassan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%7C%20Design%20%7C%20DevOps&descAlignY=58&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0000,100:FF0000&height=190&section=header&text=Seifudin&fontSize=58&fontColor=F6EFED&animation=fadeIn&fontAlignY=36&desc=I%20design%20it%2C%20build%20it%2C%20then%20check%20it%20twice.&descAlignY=58&descSize=17" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=600&speed=30&color=0033FF&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;Graphic+Designer;UI%2FUX+Designer;DevOps+Engineer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=900&speed=40&color=FF0000&center=true&vCenter=true&width=560&lines=%3E+websites;%3E+AI+video+pipelines;%3E+design+systems;%3E+based+in+Nairobi%2C+Kenya)](https://seifudin.vercel.app)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seifudin-hassan)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:seifudinhassan2006@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/s3if.udin)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@s3if.udin)
+[![Website](https://img.shields.io/badge/seifudin.vercel.app-FF0000?style=flat-square&logoColor=white)](https://seifudin.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F0000?style=flat-square&logo=linkedin&logoColor=F6EFED)](https://www.linkedin.com/in/seifudin-hassan)
+[![X](https://img.shields.io/badge/@Seifudin__Hassan-0F0000?style=flat-square&logo=x&logoColor=F6EFED)](https://x.com/Seifudin_Hassan)
+[![Instagram](https://img.shields.io/badge/@s3if.udin-0F0000?style=flat-square&logo=instagram&logoColor=F6EFED)](https://instagram.com/s3if.udin)
+[![Email](https://img.shields.io/badge/Email-0F0000?style=flat-square&logo=gmail&logoColor=F6EFED)](mailto:hassanseifudin2006@gmail.com)
+
+<br>
+
+I'm a self-taught engineer in Nairobi who never picked between design and code, so I do both.<br>
+I ship websites, AI video pipelines and the design systems that stop a brand from going rogue.
+
+<br>
+
+`./now`
+
+**Junior Software Engineer** at **FinSense Africa** · BSc Computer Science, Open University of Kenya
+
+<br>
+
+`./stack`
+
+**Code** &nbsp;`TypeScript` `JavaScript` `Python` `PHP` `SQL`
+
+**Frameworks** &nbsp;`React` `Next.js` `Astro` `NestJS` `Tailwind CSS` `GSAP` `Prisma`
+
+**AI & media** &nbsp;`Claude` `AI agents` `Whisper ASR` `ElevenLabs TTS` `Programmatic video`
+
+**Infra** &nbsp;`Docker` `PostgreSQL` `Vercel` `Git` `Linux`
+
+**Design** &nbsp;`Figma` `Adobe Suite` `UI/UX` `Design systems` `Brand & type` `Canva`
+
+<br>
+
+`./work`
+
+Real sites for real businesses: **FinSense Africa** · **Azram LLC** · **Islamic Chamber of Trade and Industry** · **ZS Safaris** · **Urbantique**
+
+Side projects in the pinned repos below, each built to learn one thing properly. Rough edges included.
 
 <br>
 
@@ -15,28 +49,12 @@
 
 <br>
 
-I build full-stack systems and design the interfaces and motion content that sit on top of them.
+`$ hello`
+
+Hiring, building something, or just want to argue about fonts? **[Say something →](https://seifudin.vercel.app/#contact)**
 
 <br>
 
-## Stack
-
-**Languages** &nbsp;`JavaScript` `TypeScript` `Python` `HTML/CSS`
-
-**Frameworks** &nbsp;`React` `Next.js` `Node.js` `Express` `Tailwind CSS`
-
-**Cloud & DevOps** &nbsp;`AWS` `Docker` `Kubernetes` `Terraform` `Vercel` `Firebase`
-
-**Data** &nbsp;`MongoDB` `MySQL` `DynamoDB`
-
-**Design & Motion** &nbsp;`Figma` `Adobe Illustrator` `Adobe Photoshop` `Adobe After Effects` `Adobe Premiere Pro` `Canva`
-
-<br>
-
-📌 Pinned repos below for project work — ThesisTrack, portfolio, and more.
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0033FF,100:FFCCF2&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,100:0F0000&height=100&section=footer" />
 
 </div>
