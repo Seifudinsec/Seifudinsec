@@ -7,10 +7,12 @@
 </a>
 
 <a href="https://seifudin.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2200&pause=1100&color=FF0000&center=true&vCenter=true&width=560&height=44&lines=%3E+I+design+it.;%3E+I+build+it.;%3E+then+I+check+it+twice.;%3E+websites+%C2%B7+AI+video+%C2%B7+design+systems" alt="I design it, build it, then check it twice." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2200&pause=1100&color=FF0000&center=true&vCenter=true&width=640&height=44&lines=%3E+Software+Engineer;%3E+Creative+Marketing+%26+Graphic+Designer;%3E+AI+Engineer;%3E+I+design+it%2C+build+it%2C+then+check+it+twice." alt="Software Engineer · Creative Marketing & Graphic Designer · AI Engineer" />
 </a>
 
 <br><br>
+
+**Software Engineer &nbsp;·&nbsp; Creative Marketing & Graphic Designer &nbsp;·&nbsp; AI Engineer**
 
 ![Open to new projects](https://img.shields.io/badge/%E2%97%8F%20open%20to%20new%20projects-FF0000?style=for-the-badge&labelColor=0F0000)
 ![Nairobi](https://img.shields.io/badge/UTC%2B3%20%C2%B7%20Nairobi%2C%20Kenya-0F0000?style=for-the-badge)
