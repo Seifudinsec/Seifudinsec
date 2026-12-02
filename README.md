@@ -7,7 +7,7 @@
 </a>
 
 <a href="https://seifudin.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2200&pause=1100&color=FF0000&center=true&vCenter=true&width=640&height=44&lines=%3E+Software+Engineer;%3E+Creative+Marketing+%26+Graphic+Designer;%3E+AI+Engineer;%3E+I+design+it%2C+build+it%2C+then+check+it+twice." alt="Software Engineer · Creative Marketing & Graphic Designer · AI Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2200&pause=1100&color=FF0000&center=true&vCenter=true&width=640&height=44&lines=%3E+Software+Engineer;%3E+Creative+Marketing+%26+Graphic+Designer;%3E+AI+Engineer;%3E+From+the+first+sketch+to+the+live+site%2C+it%E2%80%99s+me." alt="Software Engineer · Creative Marketing & Graphic Designer · AI Engineer" />
 </a>
 
 <br><br>
@@ -19,7 +19,7 @@
 
 ### I'm a self-taught engineer in Nairobi who never picked between design and code, so I do both.
 
-I ship **websites**, **AI video pipelines** and the **design systems** that stop a brand from going rogue.
+I'm a **full-stack developer** with a **designer's eye**. Bring me an idea and I'll design it, build it and get it live, so you only deal with one person from start to finish.
 
 <a href="https://seifudin.vercel.app"><img src="https://img.shields.io/badge/seifudin.vercel.app-FF0000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="seifudin.vercel.app" /></a> <a href="https://www.linkedin.com/in/seifudin-hassan"><img src="https://img.shields.io/badge/LinkedIn-1A0505?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGMDAwMCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a> <a href="https://x.com/Seifudin_Hassan"><img src="https://img.shields.io/badge/@Seifudin__Hassan-1A0505?style=for-the-badge&logo=x&logoColor=FF0000" alt="@Seifudin_Hassan" /></a> <a href="https://instagram.com/s3if.udin"><img src="https://img.shields.io/badge/@s3if.udin-1A0505?style=for-the-badge&logo=instagram&logoColor=FF0000" alt="@s3if.udin" /></a> <a href="https://tiktok.com/@s3if.udin"><img src="https://img.shields.io/badge/TikTok-1A0505?style=for-the-badge&logo=tiktok&logoColor=FF0000" alt="TikTok" /></a> <a href="mailto:hassanseifudin2006@gmail.com"><img src="https://img.shields.io/badge/Email-1A0505?style=for-the-badge&logo=gmail&logoColor=FF0000" alt="Email" /></a>
 
@@ -33,7 +33,7 @@ I ship **websites**, **AI video pipelines** and the **design systems** that stop
 
 ## Work I'm proud of.
 
-Real sites for real businesses, all live right now. Click one to visit.
+Five sites I built for paying clients. All of them are live, so click through and try them.
 
 <table>
   <tr>
@@ -68,9 +68,9 @@ Real sites for real businesses, all live right now. Click one to visit.
 
 `./projects`
 
-## Made some. Broke some.
+## Things I built to learn.
 
-Side projects, each built to learn one thing properly. Rough edges included.
+Personal builds, plus the JPMorgan Chase and Commonwealth Bank engineering programmes. The code for each one is on GitHub, bugs and all.
 
 <table>
   <tr>
@@ -129,7 +129,7 @@ Plus **Midas Transaction Service** and **CommBank Web & Server** from the JPMorg
 
 ## Say something.
 
-Hiring, building something, or just want to argue about fonts? All three are good reasons to write.
+Hiring, or need a website, a campaign or an AI tool built? Send me a message. I usually reply within 24 hours.
 
 <a href="https://seifudin.vercel.app/#contact"><img src="https://img.shields.io/badge/Send%20a%20message%20%E2%86%92-FF0000?style=for-the-badge&labelColor=FF0000" /></a>
 
